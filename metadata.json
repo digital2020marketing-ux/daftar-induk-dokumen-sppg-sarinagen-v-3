@@ -1,0 +1,8 @@
+{
+  "name": "Daftar Induk Dokumen HACCP SPPG Sarinagen Admin dan User  (Jangan Di Hapus) versi 2",
+  "description": "Portal Daftar Induk Dokumen dan Rekaman Sistem HACCP SPPG XYZ - Satuan Pelayanan Pemenuhan Gizi (MBG)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

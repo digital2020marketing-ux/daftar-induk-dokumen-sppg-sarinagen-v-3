@@ -1,0 +1,51 @@
+{
+  "entities": {
+    "DocumentItem": {
+      "title": "HACCP Document",
+      "description": "Dokumen HACCP SPPG",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "code": { "type": "string" },
+        "title": { "type": "string" },
+        "categoryId": { "type": "number" },
+        "categoryName": { "type": "string" },
+        "subCategory": { "type": "string" },
+        "link": { "type": "string" },
+        "revision": { "type": "string" },
+        "effectiveDate": { "type": "string" },
+        "status": { "type": "string" },
+        "notes": { "type": "string" },
+        "lastUpdated": { "type": "string" },
+        "obsoleteReason": { "type": "string" },
+        "replacedByCode": { "type": "string" }
+      },
+      "required": ["id", "code", "title"]
+    },
+    "SppgMetadata": {
+      "title": "SPPG Metadata",
+      "description": "Metadata SPPG Badan Gizi Nasional",
+      "type": "object",
+      "properties": {
+        "unitName": { "type": "string" },
+        "location": { "type": "string" },
+        "headName": { "type": "string" },
+        "haccpLeader": { "type": "string" },
+        "contactPhone": { "type": "string" },
+        "contactEmail": { "type": "string" },
+        "address": { "type": "string" },
+        "lastAuditDate": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/haccp_documents/{docId}": {
+      "schema": "DocumentItem",
+      "description": "Koleksi daftar induk dokumen HACCP"
+    },
+    "/sppg_metadata/{metaId}": {
+      "schema": "SppgMetadata",
+      "description": "Dokumen metadata SPPG"
+    }
+  }
+}
